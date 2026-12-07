@@ -22,11 +22,11 @@
     "build:e2e": "node -e \"process.env.YDM_REPO=process.env.YDM_REPO||'ydm-test/ydm';process.env.YDM_SCAN_BASE='http://127.0.0.1:47871';require('child_process').execSync('npx wxt build',{stdio:'inherit',env:process.env})\""
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1",
-    "web-ext": "^10.8.0",
+    "vitest": "^5.1.2",
+    "web-ext": "^10.9.0",
     "wxt": "^0.21.5"
   },
   "dependencies": {
